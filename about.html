@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — BCA Student Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dashboard-page">
+
+<div class="bg-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+<div class="app-shell">
+  <button class="sidebar-toggle-btn glass" id="sidebarToggleBtn"><i class="fa-solid fa-bars"></i></button>
+  <aside class="sidebar glass" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="brand-text"><b>BCA Portal</b><span>2026 Batch</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+      <a href="notes.html"><i class="fa-solid fa-book-open"></i> Notes</a>
+      <a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a>
+      <a href="assignments.html"><i class="fa-solid fa-file-pen"></i> Assignments</a>
+      <a href="timetable.html"><i class="fa-solid fa-table-cells"></i> Timetable</a>
+      <a href="results.html"><i class="fa-solid fa-chart-simple"></i> Results</a>
+      <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+    </nav>
+    <a href="#" class="sidebar-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <main class="main-content">
+    <div class="topbar glass fade-in">
+      <div class="topbar-greet"><h1>About</h1><p>College and portal information</p></div>
+      <div class="topbar-actions">
+        <img src="https://ui-avatars.com/api/?name=BCA+Student&background=2563eb&color=fff" class="topbar-avatar js-profile-photo" alt="avatar"/>
+      </div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card glass slide-up">
+        <h3><i class="fa-solid fa-building-columns"></i> College Information</h3>
+        <p><b>Loyola College of Arts and Science</b><br/>Mettala, Tamil Nadu</p>
+        <p style="margin-top:8px;">Affiliated to Periyar University. Offering undergraduate and postgraduate programs across Arts, Science, and Computer Applications.</p>
+      </div>
+
+      <div class="about-card glass slide-up">
+        <h3><i class="fa-solid fa-code"></i> Developer Information</h3>
+        <ul>
+          <li>Developed by a BCA student, 2024–2027 batch</li>
+          <li>Built with HTML, CSS &amp; JavaScript</li>
+          <li>Design: Blue &amp; White Glassmorphism</li>
+          <li>Fonts: Poppins · Icons: Font Awesome</li>
+        </ul>
+      </div>
+
+      <div class="about-card glass slide-up">
+        <h3><i class="fa-solid fa-circle-info"></i> Version</h3>
+        <p>BCA Student Portal — <b>v1.0.0</b></p>
+        <p style="margin-top:8px;">Released July 2026 for the 2026 Batch.</p>
+      </div>
+
+      <div class="about-card glass slide-up">
+        <h3><i class="fa-solid fa-shield-halved"></i> Privacy</h3>
+        <p>Your profile photo and preferences are stored only in your browser's local storage and are never uploaded anywhere.</p>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

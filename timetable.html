@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Timetable — BCA Student Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dashboard-page">
+
+<div class="bg-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+<div class="app-shell">
+  <button class="sidebar-toggle-btn glass" id="sidebarToggleBtn"><i class="fa-solid fa-bars"></i></button>
+  <aside class="sidebar glass" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="brand-text"><b>BCA Portal</b><span>2026 Batch</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+      <a href="notes.html"><i class="fa-solid fa-book-open"></i> Notes</a>
+      <a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a>
+      <a href="assignments.html"><i class="fa-solid fa-file-pen"></i> Assignments</a>
+      <a href="timetable.html"><i class="fa-solid fa-table-cells"></i> Timetable</a>
+      <a href="results.html"><i class="fa-solid fa-chart-simple"></i> Results</a>
+      <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+    </nav>
+    <a href="#" class="sidebar-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <main class="main-content">
+    <div class="topbar glass fade-in">
+      <div class="topbar-greet"><h1>Timetable</h1><p>Your weekly class schedule</p></div>
+      <div class="topbar-actions">
+        <img src="https://ui-avatars.com/api/?name=BCA+Student&background=2563eb&color=fff" class="topbar-avatar js-profile-photo" alt="avatar"/>
+      </div>
+    </div>
+
+    <div class="timetable-wrap glass slide-up">
+      <table class="timetable">
+        <thead>
+          <tr><th></th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>9:00</th>
+            <td style="background:#2563eb">DSA</td>
+            <td style="background:#3b82f6">DBMS</td>
+            <td style="background:#1d4fb0">OS</td>
+            <td style="background:#0b2f6b">Web Tech</td>
+            <td style="background:#60a5fa">SE</td>
+          </tr>
+          <tr>
+            <th>10:00</th>
+            <td style="background:#3b82f6">DBMS</td>
+            <td style="background:#2563eb">DSA</td>
+            <td style="background:#60a5fa">SE</td>
+            <td style="background:#1d4fb0">OS</td>
+            <td style="background:#0b2f6b">Web Tech</td>
+          </tr>
+          <tr>
+            <th>11:00</th>
+            <td style="background:#0ea36a">Break</td>
+            <td style="background:#0ea36a">Break</td>
+            <td style="background:#0ea36a">Break</td>
+            <td style="background:#0ea36a">Break</td>
+            <td style="background:#0ea36a">Break</td>
+          </tr>
+          <tr>
+            <th>11:20</th>
+            <td style="background:#1d4fb0">OS</td>
+            <td style="background:#0b2f6b">Web Tech</td>
+            <td style="background:#2563eb">DSA</td>
+            <td style="background:#3b82f6">DBMS</td>
+            <td style="background:#1d4fb0">OS</td>
+          </tr>
+          <tr>
+            <th>12:20</th>
+            <td style="background:#60a5fa">SE</td>
+            <td style="background:#1d4fb0">OS</td>
+            <td style="background:#3b82f6">DBMS</td>
+            <td style="background:#60a5fa">SE</td>
+            <td style="background:#2563eb">DSA</td>
+          </tr>
+          <tr>
+            <th>1:20</th>
+            <td colspan="5" style="background:#f59e0b">Lunch Break</td>
+          </tr>
+          <tr>
+            <th>2:20</th>
+            <td style="background:#0b2f6b">Web Tech Lab</td>
+            <td style="background:#123a82">DBMS Lab</td>
+            <td style="background:#0b2f6b">Web Tech Lab</td>
+            <td style="background:#123a82">DBMS Lab</td>
+            <td style="background:#8b5cf6">Library</td>
+          </tr>
+          <tr>
+            <th>3:20</th>
+            <td style="background:#0b2f6b">Web Tech Lab</td>
+            <td style="background:#123a82">DBMS Lab</td>
+            <td style="background:#0b2f6b">Web Tech Lab</td>
+            <td style="background:#123a82">DBMS Lab</td>
+            <td style="background:#8b5cf6">Sports</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

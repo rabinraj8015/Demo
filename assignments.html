@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Assignments — BCA Student Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dashboard-page">
+
+<div class="bg-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+<div class="app-shell">
+  <button class="sidebar-toggle-btn glass" id="sidebarToggleBtn"><i class="fa-solid fa-bars"></i></button>
+  <aside class="sidebar glass" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="brand-text"><b>BCA Portal</b><span>2026 Batch</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+      <a href="notes.html"><i class="fa-solid fa-book-open"></i> Notes</a>
+      <a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a>
+      <a href="assignments.html"><i class="fa-solid fa-file-pen"></i> Assignments</a>
+      <a href="timetable.html"><i class="fa-solid fa-table-cells"></i> Timetable</a>
+      <a href="results.html"><i class="fa-solid fa-chart-simple"></i> Results</a>
+      <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+    </nav>
+    <a href="#" class="sidebar-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <main class="main-content">
+    <div class="topbar glass fade-in">
+      <div class="topbar-greet"><h1>Assignments</h1><p>Track and submit your pending work</p></div>
+      <div class="topbar-actions">
+        <img src="https://ui-avatars.com/api/?name=BCA+Student&background=2563eb&color=fff" class="topbar-avatar js-profile-photo" alt="avatar"/>
+      </div>
+    </div>
+
+    <div class="assign-grid">
+      <div class="assign-card glass slide-up">
+        <div class="assign-top">
+          <div><h4>DBMS — Normalization Exercise</h4><span>Database Management Systems</span></div>
+          <span class="status-pill status-pending">Pending</span>
+        </div>
+        <p class="assign-meta"><i class="fa-solid fa-calendar"></i> Due: 24 Jul 2026</p>
+        <button class="btn btn-primary js-submit-assignment">Submit Assignment</button>
+      </div>
+
+      <div class="assign-card glass slide-up">
+        <div class="assign-top">
+          <div><h4>DSA — Graph Traversal Report</h4><span>Data Structures &amp; Algorithms</span></div>
+          <span class="status-pill status-submitted">Submitted</span>
+        </div>
+        <p class="assign-meta"><i class="fa-solid fa-calendar"></i> Due: 18 Jul 2026</p>
+        <button class="btn btn-ghost" disabled>Submitted</button>
+      </div>
+
+      <div class="assign-card glass slide-up">
+        <div class="assign-top">
+          <div><h4>Web Tech — Responsive Portfolio</h4><span>Web Technologies</span></div>
+          <span class="status-pill status-pending">Pending</span>
+        </div>
+        <p class="assign-meta"><i class="fa-solid fa-calendar"></i> Due: 27 Jul 2026</p>
+        <button class="btn btn-primary js-submit-assignment">Submit Assignment</button>
+      </div>
+
+      <div class="assign-card glass slide-up">
+        <div class="assign-top">
+          <div><h4>OS — Process Scheduling Simulation</h4><span>Operating Systems</span></div>
+          <span class="status-pill status-overdue">Overdue</span>
+        </div>
+        <p class="assign-meta"><i class="fa-solid fa-calendar"></i> Due: 15 Jul 2026</p>
+        <button class="btn btn-primary js-submit-assignment">Submit Assignment</button>
+      </div>
+
+      <div class="assign-card glass slide-up">
+        <div class="assign-top">
+          <div><h4>Software Engineering — SRS Document</h4><span>Software Engineering</span></div>
+          <span class="status-pill status-submitted">Submitted</span>
+        </div>
+        <p class="assign-meta"><i class="fa-solid fa-calendar"></i> Due: 10 Jul 2026</p>
+        <button class="btn btn-ghost" disabled>Submitted</button>
+      </div>
+
+      <div class="assign-card glass slide-up">
+        <div class="assign-top">
+          <div><h4>Computer Networks — Subnetting Worksheet</h4><span>Computer Networks</span></div>
+          <span class="status-pill status-pending">Pending</span>
+        </div>
+        <p class="assign-meta"><i class="fa-solid fa-calendar"></i> Due: 30 Jul 2026</p>
+        <button class="btn btn-primary js-submit-assignment">Submit Assignment</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Notes — BCA Student Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dashboard-page">
+
+<div class="bg-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+<div class="app-shell">
+  <button class="sidebar-toggle-btn glass" id="sidebarToggleBtn"><i class="fa-solid fa-bars"></i></button>
+  <aside class="sidebar glass" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="brand-text"><b>BCA Portal</b><span>2026 Batch</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+      <a href="notes.html"><i class="fa-solid fa-book-open"></i> Notes</a>
+      <a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a>
+      <a href="assignments.html"><i class="fa-solid fa-file-pen"></i> Assignments</a>
+      <a href="timetable.html"><i class="fa-solid fa-table-cells"></i> Timetable</a>
+      <a href="results.html"><i class="fa-solid fa-chart-simple"></i> Results</a>
+      <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+    </nav>
+    <a href="#" class="sidebar-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <main class="main-content">
+    <div class="topbar glass fade-in">
+      <div class="topbar-greet"><h1>Notes</h1><p>Subject notes and study material</p></div>
+      <div class="topbar-actions">
+        <img src="https://ui-avatars.com/api/?name=BCA+Student&background=2563eb&color=fff" class="topbar-avatar js-profile-photo" alt="avatar"/>
+      </div>
+    </div>
+
+    <div class="notes-toolbar">
+      <div class="search-box glass">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="noteSearch" placeholder="Search notes by subject..." />
+      </div>
+      <div class="chip-row">
+        <button class="chip active" data-category="all">All</button>
+        <button class="chip" data-category="core">Core</button>
+        <button class="chip" data-category="elective">Elective</button>
+        <button class="chip" data-category="lab">Lab</button>
+      </div>
+    </div>
+
+    <div class="notes-grid">
+      <div class="note-card glass slide-up" data-title="Data Structures & Algorithms" data-category="core">
+        <div class="note-icon"><i class="fa-solid fa-diagram-project"></i></div>
+        <h4>Data Structures &amp; Algorithms</h4>
+        <span>Unit 1–5 · PDF · 4.2 MB</span>
+        <button class="btn btn-ghost note-download js-download-note">Download</button>
+      </div>
+      <div class="note-card glass slide-up" data-title="Database Management Systems" data-category="core">
+        <div class="note-icon"><i class="fa-solid fa-database"></i></div>
+        <h4>Database Management Systems</h4>
+        <span>Unit 1–5 · PDF · 3.6 MB</span>
+        <button class="btn btn-ghost note-download js-download-note">Download</button>
+      </div>
+      <div class="note-card glass slide-up" data-title="Operating Systems" data-category="core">
+        <div class="note-icon"><i class="fa-solid fa-microchip"></i></div>
+        <h4>Operating Systems</h4>
+        <span>Unit 1–5 · PDF · 2.9 MB</span>
+        <button class="btn btn-ghost note-download js-download-note">Download</button>
+      </div>
+      <div class="note-card glass slide-up" data-title="Web Technologies" data-category="elective">
+        <div class="note-icon"><i class="fa-solid fa-code"></i></div>
+        <h4>Web Technologies</h4>
+        <span>Unit 1–5 · PDF · 5.1 MB</span>
+        <button class="btn btn-ghost note-download js-download-note">Download</button>
+      </div>
+      <div class="note-card glass slide-up" data-title="Software Engineering" data-category="elective">
+        <div class="note-icon"><i class="fa-solid fa-gears"></i></div>
+        <h4>Software Engineering</h4>
+        <span>Unit 1–5 · PDF · 3.1 MB</span>
+        <button class="btn btn-ghost note-download js-download-note">Download</button>
+      </div>
+      <div class="note-card glass slide-up" data-title="DBMS Lab Manual" data-category="lab">
+        <div class="note-icon"><i class="fa-solid fa-flask"></i></div>
+        <h4>DBMS Lab Manual</h4>
+        <span>All experiments · PDF · 1.8 MB</span>
+        <button class="btn btn-ghost note-download js-download-note">Download</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

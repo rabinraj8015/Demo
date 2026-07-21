@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Settings — BCA Student Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dashboard-page">
+
+<div class="bg-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+<div class="app-shell">
+  <button class="sidebar-toggle-btn glass" id="sidebarToggleBtn"><i class="fa-solid fa-bars"></i></button>
+  <aside class="sidebar glass" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="brand-text"><b>BCA Portal</b><span>2026 Batch</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+      <a href="notes.html"><i class="fa-solid fa-book-open"></i> Notes</a>
+      <a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a>
+      <a href="assignments.html"><i class="fa-solid fa-file-pen"></i> Assignments</a>
+      <a href="timetable.html"><i class="fa-solid fa-table-cells"></i> Timetable</a>
+      <a href="results.html"><i class="fa-solid fa-chart-simple"></i> Results</a>
+      <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+    </nav>
+    <a href="#" class="sidebar-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <main class="main-content">
+    <div class="topbar glass fade-in">
+      <div class="topbar-greet"><h1>Settings</h1><p>Customize your portal experience</p></div>
+      <div class="topbar-actions">
+        <img src="https://ui-avatars.com/api/?name=BCA+Student&background=2563eb&color=fff" class="topbar-avatar js-profile-photo" alt="avatar"/>
+      </div>
+    </div>
+
+    <div class="panel glass slide-up">
+      <div class="panel-head"><h2><i class="fa-solid fa-palette"></i> Appearance</h2></div>
+      <div class="theme-choice-row">
+        <div class="theme-choice" data-theme="light"><i class="fa-solid fa-sun"></i><br/>Light Mode</div>
+        <div class="theme-choice" data-theme="dark"><i class="fa-solid fa-moon"></i><br/>Dark Mode</div>
+      </div>
+    </div>
+
+    <div class="settings-list">
+      <div class="settings-row glass slide-up">
+        <div class="settings-row-info"><h4>Dark Mode</h4><p>Switch between light and dark theme instantly</p></div>
+        <label class="switch"><input type="checkbox" class="dark-mode-toggle"/><span class="switch-slider"></span></label>
+      </div>
+
+      <div class="settings-row glass slide-up">
+        <div class="settings-row-info"><h4>Change Profile Image</h4><p>Upload a new profile photo from your device</p></div>
+        <button class="btn btn-primary" onclick="document.getElementById('changePhotoInput').click()">Upload</button>
+        <input type="file" id="changePhotoInput" accept="image/*" style="display:none" />
+      </div>
+
+      <div class="settings-row glass slide-up">
+        <div class="settings-row-info"><h4>Notifications</h4><p>Receive alerts about assignments and announcements</p></div>
+        <label class="switch"><input type="checkbox" id="notifToggle" checked/><span class="switch-slider"></span></label>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

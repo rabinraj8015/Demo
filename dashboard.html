@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard — BCA Student Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dashboard-page">
+
+<div class="bg-blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+<div class="app-shell">
+  <button class="sidebar-toggle-btn glass" id="sidebarToggleBtn"><i class="fa-solid fa-bars"></i></button>
+  <aside class="sidebar glass" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="logo-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div class="brand-text"><b>BCA Portal</b><span>2026 Batch</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+      <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+      <a href="notes.html"><i class="fa-solid fa-book-open"></i> Notes</a>
+      <a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a>
+      <a href="assignments.html"><i class="fa-solid fa-file-pen"></i> Assignments</a>
+      <a href="timetable.html"><i class="fa-solid fa-table-cells"></i> Timetable</a>
+      <a href="results.html"><i class="fa-solid fa-chart-simple"></i> Results</a>
+      <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+      <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+    </nav>
+    <a href="#" class="sidebar-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+  </aside>
+
+  <main class="main-content">
+    <div class="topbar glass fade-in">
+      <div class="topbar-greet">
+        <h1>Welcome BCA Student 👋</h1>
+        <p>Here's your academic overview for today</p>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn glass"><i class="fa-solid fa-bell"></i><span class="dot"></span></button>
+        <img src="https://ui-avatars.com/api/?name=BCA+Student&background=2563eb&color=fff" class="topbar-avatar js-profile-photo" alt="avatar"/>
+      </div>
+    </div>
+
+    <section class="stats-grid">
+      <div class="stat-card glass slide-up" style="animation-delay:.05s">
+        <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+        <h3>92%</h3>
+        <p>Attendance</p>
+        <span class="stat-trend trend-up"><i class="fa-solid fa-arrow-up"></i> 2.1% this month</span>
+      </div>
+      <div class="stat-card glass slide-up" style="animation-delay:.1s">
+        <div class="stat-icon"><i class="fa-solid fa-file-pen"></i></div>
+        <h3>4 / 6</h3>
+        <p>Assignments Done</p>
+        <span class="stat-trend trend-up"><i class="fa-solid fa-check"></i> 2 pending</span>
+      </div>
+      <div class="stat-card glass slide-up" style="animation-delay:.15s">
+        <div class="stat-icon"><i class="fa-solid fa-chalkboard"></i></div>
+        <h3>5</h3>
+        <p>Today's Classes</p>
+        <span class="stat-trend trend-down"><i class="fa-solid fa-clock"></i> Next: 11:00 AM</span>
+      </div>
+      <div class="stat-card glass slide-up" style="animation-delay:.2s">
+        <div class="stat-icon"><i class="fa-solid fa-chart-simple"></i></div>
+        <h3>8.42</h3>
+        <p>Semester CGPA</p>
+        <span class="stat-trend trend-up"><i class="fa-solid fa-arrow-up"></i> Grade A</span>
+      </div>
+    </section>
+
+    <div class="content-grid">
+      <div>
+        <div class="panel glass slide-up">
+          <div class="panel-head">
+            <h2><i class="fa-solid fa-chart-column"></i> Weekly Attendance</h2>
+            <a href="attendance.html">View details</a>
+          </div>
+          <div class="chart-bars">
+            <div class="bar-col"><div class="bar" style="height:70%"></div><span class="bar-label">Mon</span></div>
+            <div class="bar-col"><div class="bar" style="height:90%"></div><span class="bar-label">Tue</span></div>
+            <div class="bar-col"><div class="bar" style="height:60%"></div><span class="bar-label">Wed</span></div>
+            <div class="bar-col"><div class="bar" style="height:100%"></div><span class="bar-label">Thu</span></div>
+            <div class="bar-col"><div class="bar" style="height:80%"></div><span class="bar-label">Fri</span></div>
+            <div class="bar-col"><div class="bar" style="height:40%"></div><span class="bar-label">Sat</span></div>
+          </div>
+        </div>
+
+        <div class="panel glass slide-up">
+          <div class="panel-head">
+            <h2><i class="fa-solid fa-bolt"></i> Quick Actions</h2>
+          </div>
+          <div class="quick-actions">
+            <button onclick="window.location.href='assignments.html'"><i class="fa-solid fa-upload"></i> Submit Assignment</button>
+            <button onclick="window.location.href='notes.html'"><i class="fa-solid fa-download"></i> Download Notes</button>
+            <button onclick="window.location.href='timetable.html'"><i class="fa-solid fa-table-cells"></i> View Timetable</button>
+            <button onclick="window.location.href='results.html'"><i class="fa-solid fa-chart-simple"></i> Check Results</button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel glass slide-left">
+          <div class="panel-head">
+            <h2><i class="fa-solid fa-bullhorn"></i> Notifications</h2>
+          </div>
+          <div class="notif-item"><div class="notif-dot"></div><div><h4>DBMS Assignment 3 due tomorrow</h4><span>2 hours ago</span></div></div>
+          <div class="notif-item"><div class="notif-dot"></div><div><h4>Internal exam timetable released</h4><span>Yesterday</span></div></div>
+          <div class="notif-item"><div class="notif-dot"></div><div><h4>Guest lecture on AI/ML — Friday 3PM</h4><span>2 days ago</span></div></div>
+          <div class="notif-item"><div class="notif-dot"></div><div><h4>Library book return reminder</h4><span>3 days ago</span></div></div>
+        </div>
+
+        <div class="panel glass slide-left">
+          <div class="panel-head"><h2><i class="fa-solid fa-calendar-days"></i> July 2026</h2></div>
+          <div class="mini-cal-grid">
+            <span class="head">S</span><span class="head">M</span><span class="head">T</span><span class="head">W</span><span class="head">T</span><span class="head">F</span><span class="head">S</span>
+            <span></span><span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span>
+            <span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span>
+            <span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span>
+            <span>19</span><span>20</span><span class="today">21</span><span>22</span><span>23</span><span>24</span><span>25</span>
+            <span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
